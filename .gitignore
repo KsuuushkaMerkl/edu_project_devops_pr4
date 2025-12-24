@@ -34,3 +34,4 @@ django/certs/*.pem
 nginx/certs/*.key
 nginx/certs/*-key.pem
 nginx/certs/*.pem
+nginx/certs
